@@ -4,6 +4,18 @@ Power BI · SQL · Machine Learning · Operational &amp; Financial Analytics
 
 This project is an end-to-end analytics solution built to give full visibility into the Order Life Cycle — from quotation → sales → production → installation. It combines Power BI, advanced DAX modelling, and a Python-based forecasting model to provide a clear, actionable understanding of performance across sales, revenue, operational conversion, and future demand.
 
+<img width="1341" height="746" alt="image" src="https://github.com/user-attachments/assets/03897c02-3599-47b1-84a5-c7800260d409" />
+
+
+<img width="1341" height="751" alt="image" src="https://github.com/user-attachments/assets/f449b156-58d4-41ba-aa73-8ff1266c0405" />
+
+
+<img width="1335" height="746" alt="image" src="https://github.com/user-attachments/assets/219fdd31-4ea7-4339-b36b-02f8305207a4" />
+
+
+<img width="1337" height="747" alt="image" src="https://github.com/user-attachments/assets/bce8a004-1560-4f93-83fc-3dcd3243e8a1" />
+
+
 ⭐ Project Overview
 
 I designed and developed a complete analytical suite that includes:
